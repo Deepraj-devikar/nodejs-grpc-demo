@@ -1,0 +1,25 @@
+{
+  "name": "nodejs-grpc-demo",
+  "version": "1.0.0",
+  "description": "gRPC demo simple",
+  "homepage": "https://github.com/Deepraj-devikar/nodejs-grpc-demo#readme",
+  "bugs": {
+    "url": "https://github.com/Deepraj-devikar/nodejs-grpc-demo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Deepraj-devikar/nodejs-grpc-demo.git"
+  },
+  "license": "ISC",
+  "author": "Deepraj Devikar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start-server": "node server.js",
+    "call-client": "node client.js"
+  },
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.3",
+    "@grpc/proto-loader": "^0.8.0"
+  }
+}
